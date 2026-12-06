@@ -105,13 +105,13 @@ model = "deepseek-chat"
 
 ### 3. 启动服务
 
-本地运行完整后端请加上 `--local` 参数（不带参数默认会 307 跳转到线上预览站点）：
+运行以下命令会启动本地服务，并在默认浏览器中打开展示页。
 
 ```powershell
-python run.py --local
+python run.py
 ```
 
-启动后用浏览器访问：
+使用 `python run.py --local` 可手动打开浏览器。
 
 - 产品导览页：`http://127.0.0.1:8765/`
 - 会谈工作台：`http://127.0.0.1:8765/app`（开两个浏览器窗口或两个独立配置文件即可模拟双人跨语言会谈）
@@ -137,7 +137,7 @@ Yipact/
 │   └── js/                  # 原生 ES Modules 前端逻辑、10 语种词条与内置五步演示资源
 ├── shared/                  # 前后端共享的阅读语言指令配置
 ├── 语料/                    # 运行所需的双语外贸谈判参考语料（连续对话.csv）
-├── run.py                   # 启动入口（python run.py --local 运行本机完整服务）
+├── run.py                   # 本地启动入口
 ├── LICENSE                  # PolyForm Noncommercial License 1.0.0 许可协议
 ├── README.md                # 英文 README（仓库首页默认）
 └── README.zh-CN.md          # 简体中文 README
