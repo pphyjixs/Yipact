@@ -105,13 +105,13 @@ This file is optional—you can also start the app first and enter your API base
 
 ### 3. Start the Server
 
-Pass `--local` to run the full local backend (running without `--local` redirects to the hosted demo):
+Run the following command to start the local server and open the showcase in your default browser.
 
 ```powershell
-python run.py --local
+python run.py
 ```
 
-Then open in your browser:
+Use `python run.py --local` to open the browser manually.
 
 - Product showcase: `http://127.0.0.1:8765/`
 - Meeting workspace: `http://127.0.0.1:8765/app` (open two browser windows or two profiles to simulate a two-party bilingual meeting)
@@ -137,7 +137,7 @@ Yipact/
 │   └── js/                  # Native ES Modules, 10 UI locales, and interactive walkthrough assets
 ├── shared/                  # Shared reading-language instruction definitions
 ├── 语料/                    # Required bilingual negotiation few-shot corpus (连续对话.csv)
-├── run.py                   # Local startup entry point (python run.py --local)
+├── run.py                   # Local startup entry point
 ├── LICENSE                  # PolyForm Noncommercial License 1.0.0
 ├── README.md                # English README (default)
 └── README.zh-CN.md          # Simplified Chinese README

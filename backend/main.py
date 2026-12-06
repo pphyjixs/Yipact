@@ -102,7 +102,7 @@ def create_app(default_provider: ProviderConfig | None = None, *, feedback_store
     frontend = ROOT / "frontend"
     if frontend.is_dir():
         mimetypes.add_type("text/javascript", ".mjs")
-        for name in ("styles", "js"):
+        for name in ("styles", "js", "assets"):
             app.mount(f"/{name}", FrontendAssets(directory=frontend / name, check_dir=False), name=name)
 
     @app.get("/", include_in_schema=False)
